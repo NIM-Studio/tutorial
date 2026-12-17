@@ -1,4 +1,4 @@
-# NIM Studio — Tutorial Datasets
+# NIM Studio Tutorial Datasets
 
 This repository hosts lightweight, fully synthetic example datasets for [NIM Studio](https://github.com/NIM-Studio/nim-studio), the Neuroinformatics Management Studio. The datasets are designed for hands-on tutorials, demonstrations and software development tests of research data organisation and management workflows.
 
